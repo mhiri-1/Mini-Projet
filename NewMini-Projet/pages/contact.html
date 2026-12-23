@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Mariem Mhiri</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/js.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Mariem Mhiri - Portfolio</h1>
+        <p>Étudiante en génie informatique | Développement web et mobile</p>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="matieres.html">Matières</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="contact.html"class="actif">Contact</a></li>
+                <li><a href="temoignage.html">Témoignage</a></li>
+            </ul>
+        </nav>
+        <button id="btn-theme" onclick="changerTheme()">🌙</button>
+    </header>
+
+    <main>
+
+    <section>
+    <h2>Me contacter</h2>
+    <p>Une question ou une proposition de stage ? Remplissez le formulaire ci-dessous.</p>
+
+<form action="mailto:mariemmhiri2004@gmail.com" method="post" onsubmit="return verifier()">        <fieldset>
+            <legend>Envoyer un message</legend>
+
+            <p>
+                <label for="nom">Nom et prénom :</label><br />
+                <input type="text" name="nom" id="nom" placeholder="Ex : Ahmed Ben Ali" size="30" required />
+            </p>
+
+            <p>
+                <label for="email">Adresse e-mail :</label><br />
+                <input type="email" name="email" id="email" placeholder="exemple@mail.com" size="30" required />
+            </p>
+
+            <p>
+                <label for="message">Message :</label><br />
+                <textarea name="message" id="message" rows="6" cols="40" required></textarea>
+            </p>
+
+            <p>
+                <input type="submit" value="Envoyer" />
+                <input type="reset" value="Effacer" />
+            </p>
+        </fieldset>
+    </form>
+
+
+        <aside>
+            <h2>Autres moyens de me joindre</h2>
+
+            <ul>
+                <li>
+                    <a href="mailto:mariemmhiri2004@gmail.com">
+                        mariemmhiri2004@gmail.com
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://github.com/mhiri-1" target="_blank">
+                        GitHub
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://linkedin.com/in/mariem-mhiri-b825ab2a4"
+                       target="_blank">
+                        LinkedIn
+                    </a>
+                </li>
+
+                <li>Sfax, Tunisie</li>
+            </ul>
+        </aside>
+
+    </main>
+
+<footer>
+    <p>Retrouvez-moi sur :
+        <a href="https://github.com/mhiri-1" target="_blank"><img src="../imges/github.png" alt="GitHub"  width="32" height="32" ></a>
+        <a href="https://linkedin.com/in/mariem-mhiri-b825ab2a4" target="_blank"><img src="../imges/linkdin.png" alt="LinkedIn" width="40" height="40"></a>
+                <a href="mailto:mariemmhiri2004@gmail.com"><img src="../imges/mail.png" alt="mail" width="50" height="50"></a>
+   
+</p>
+</footer>
+</body>
+</html>
