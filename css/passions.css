@@ -1,0 +1,12 @@
+.galerie {
+    float: none;
+    margin: 20px 0;
+}
+
+.galerie img {
+    width: auto;
+    height: 260px;
+    max-width: 30%;
+    margin-right: 2%;
+    vertical-align: top;
+}

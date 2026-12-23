@@ -1,0 +1,30 @@
+.projets article {
+    background-color: transparent;
+    border: none;
+    border-left: 2px solid #ddd3b8;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 10px 0 10px 25px;
+    margin: 20px 0;
+}
+
+.projets article:hover {
+    box-shadow: none;
+}
+
+.projets h3 {
+    color: #2f3a1f;
+    margin: 0 0 8px;
+}
+
+.projets article p {
+    margin: 5px 0;
+}
+
+.projets article strong {
+    color: #8a6a3a;
+}
+
+.projets article a {
+    color: #8a6a3a;
+}
