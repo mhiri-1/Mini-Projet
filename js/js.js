@@ -34,25 +34,37 @@ function viderResultat() {
         "<h2>Résultat</h2><p>Votre note et la correction s'afficheront ici.</p>";
 }
 
-var sombre = false;
+var sombre = localStorage.getItem("theme") == "sombre";
 
-function changerTheme() {
+function appliquerTheme() {
+    var bouton = document.getElementById("btn-theme");
 
-    if (sombre == false) {
+    if (sombre) {
         document.body.className = "sombre";
-
-        document.getElementById("btn-theme").innerHTML = "☀️";
-
-        sombre = true;
-    }
-    else {
+        if (bouton != null) {
+            bouton.innerHTML = "☀️";
+        }
+    } else {
         document.body.className = "";
-
-        document.getElementById("btn-theme").innerHTML = "🌙";
-
-        sombre = false;
+        if (bouton != null) {
+            bouton.innerHTML = "🌙";
+        }
     }
 }
+
+function changerTheme() {
+    sombre = !sombre;
+
+    if (sombre) {
+        localStorage.setItem("theme", "sombre");
+    } else {
+        localStorage.setItem("theme", "clair");
+    }
+
+    appliquerTheme();
+}
+
+document.addEventListener("DOMContentLoaded", appliquerTheme);
 function agrandir(image) {
     if (image.width == 300) {
         image.style.width = "600px";
